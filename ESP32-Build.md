@@ -17,4 +17,19 @@
 * 6x Dupont Cable (F2F 4 inch - or as short as you can find)
    * [Buy from Amazon](https://www.amazon.com/GenBasic-Piece-Female-Jumper-Wires/dp/B077N58HFK)
 
+# Wiring up the SDCARD Module
+```ditaa {cmd=true args=["-E"]}
++-------+       +----------+
+| ESP32 |       | SDCARD   |
+|       |       | MODULE   |
+|       |       |          |
+|      2+-------+CS        |
+|      4+-------+MOSI/SIMO |
+|      5+-------+CLK       |
+|     18+-------+MISO/SOMI |
+|       |       |          |
+|   3.3V+-------+          |
+|    GND+-------+          |
++-------+       +----------+
 
+```
