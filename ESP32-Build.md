@@ -35,6 +35,9 @@
 ```
 
 # Initial Software Load
-Use idf.py provided by Espressif once inside the `Sneakernet/firmware/esp32` directory.
-
 [Espressif Getting Started](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/)
+
+Use idf.py provided by Espressif once inside the `Sneakernet/firmware/esp32` directory.
+```sh
+idf.py build && idf.py flash
+```
