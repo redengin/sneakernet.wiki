@@ -1,1 +1,2 @@
-Welcome to the sneakernet wiki!
+# Build a SneakerNet node
+* ESP32
