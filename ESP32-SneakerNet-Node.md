@@ -46,6 +46,6 @@ finds the first connected esp32 device and flashes it with the latest released b
 You can provision your SneakerNet with content.
 
 On your host system
-* if not already FAT32/vfat format the sdcard
+* if not already FAT32/vfat, **format** the sdcard
 * copy the files you want to serve onto the sdcard
 
