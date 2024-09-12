@@ -1,5 +1,3 @@
-Build a SneakerNet Node
-===================================================================================
 Choice of Hardware
 
 * [[ESP32|ESP32 SneakerNet Node]]
