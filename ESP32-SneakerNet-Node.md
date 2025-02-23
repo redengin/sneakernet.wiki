@@ -30,8 +30,9 @@ Choose from the following choices to meet your budget
 |    GND+-------+GND       |
 +-------+       +----------+
 ```
-
-
+## Using straight-pinthru for microSD module
+![PXL_20250223_034250628 MP](https://github.com/user-attachments/assets/fcbf45fd-c81d-47f0-b88d-b89a6e08c71b)
+### **NOTE:** The microSd module's CS and GND are wired together (via the black wire)
 
 # Initial Software Load
 finds the first connected esp32 device and flashes it with the latest released binaries
@@ -44,5 +45,5 @@ You can provision your SneakerNet with content.
 
 On your host system
 * copy the files you want to serve onto the sdcard
-  * SneakerNet will automatically find them (just no directories please)
+  * SneakerNet will automatically find them
 
