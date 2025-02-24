@@ -1,3 +1,6 @@
+
+![1](https://github.com/user-attachments/assets/87fa746a-5581-4895-afb8-e9db921422f8)
+
 # Build of Materials
 Choose from the following choices to meet your budget
 * ESP32 SOC (buy one without the pins soldered on to simplify your build)
