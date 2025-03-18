@@ -21,17 +21,17 @@ Choose from the following choices to meet your budget
 
 # Wiring up the SDCARD Module
 ```ditaa
-+-------+       +----------+
-| ESP32 |       | SDCARD   |
-|       |       | MODULE   |
-|       |       |          |
-|   3.3V+-------+          |
-|    GND+-------+CS        |
-|    D15+-------+MOSI/SIMO |
-|     D2+-------+CLK       |
-|     D4+-------+MISO/SOMI |
-|    GND+-------+GND       |
-+-------+       +----------+
++-------+       +---------------+
+| ESP32 |       | SDCARD        |
+|       |       | MODULE        |
+|       |       |               |
+|   3.3V+-------+               |
+|    GND+-------+CS----------+  |
+|    D15+-------+MOSI/SIMO   |  |
+|     D2+-------+CLK         |  |
+|     D4+-------+MISO/SOMI   |  |
+|       |       |GND---------+  |
++-------+       +---------------+
 ```
 ## Using straight-pinthru for microSD module
 ![PXL_20250223_034250628 MP](https://github.com/user-attachments/assets/fcbf45fd-c81d-47f0-b88d-b89a6e08c71b)
