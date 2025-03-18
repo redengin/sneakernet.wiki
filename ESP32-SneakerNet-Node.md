@@ -25,7 +25,7 @@ Choose from the following choices to meet your budget
 | ESP32 |       | SDCARD        |
 |       |       | MODULE        |
 |       |       |               |
-|   3.3V+-------+               |
+|   3.3V+-------+3v3            |
 |    GND+-------+CS----------+  |
 |    D15+-------+MOSI/SIMO   |  |
 |     D2+-------+CLK         |  |
